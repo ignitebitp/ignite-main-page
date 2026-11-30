@@ -46,8 +46,8 @@
       "role": "Technical Secretary",
       "image": "/team/executive-board/aayush-arya.webp",
       "socials": {
-        "linkedin": "",
-        "website": ""
+        "linkedin": "https://www.linkedin.com/in/aayusharyaiam",
+        "website": "https://work.aayusharya.tech"
       }
     },
     {
@@ -56,8 +56,8 @@
       "role": "Treasurer",
       "image": "/team/executive-board/vijay-kumar-das.webp",
       "socials": {
-        "linkedin": "",
-        "website": ""
+        "linkedin": "https://www.linkedin.com/in/vijay-kumar-das-98b6b6363/",
+        "website": "https://vkd-cyber.github.io/portfolio_/"
       }
     },
     {
@@ -66,8 +66,8 @@
       "role": "Treasurer",
       "image": "/team/executive-board/kshitij-tiwari.webp",
       "socials": {
-        "linkedin": "",
-        "website": ""
+        "linkedin": "https://linkedin.com/in/kshitijtiwarii",
+        "website": "https://github.com/Kshitij23-tech"
       }
     }
   ],
@@ -88,7 +88,7 @@
       "role": "Publicity Head",
       "image": "/team/core-technical-team/ritu-raj.webp",
       "socials": {
-        "linkedin": "",
+          "linkedin": "https://www.linkedin.com/in/ritu-raj-singh-b878a12bb",
         "website": ""
       }
     },
@@ -128,7 +128,7 @@
       "role": "Designing Head",
       "image": "/team/core-technical-team/shreyanka-basak.webp",
       "socials": {
-        "linkedin": "",
+        "linkedin": "https://linkedin.com/in/shreyanka-basak",
         "website": ""
       }
     },
@@ -138,7 +138,7 @@
       "role": "Event Head",
       "image": "/team/core-technical-team/aditya-kumar.webp",
       "socials": {
-        "linkedin": "",
+        "linkedin": "https://linkedin.com/adikumar6625",
         "website": ""
       }
     },
@@ -148,7 +148,7 @@
       "role": "Event Head",
       "image": "/team/core-technical-team/aditi-maharor.webp",
       "socials": {
-        "linkedin": "",
+        "linkedin": "https://linkedin.com/in/aditimaharor",
         "website": ""
       }
     },
@@ -158,7 +158,7 @@
       "role": "Coding & Innovation Head",
       "image": "/team/core-technical-team/prisha-raj.webp",
       "socials": {
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/prisha-raj-a41092366",
         "website": ""
       }
     },
@@ -178,8 +178,8 @@
       "role": "Coding & Innovation Head",
       "image": "/team/core-technical-team/krish-agarwal.webp",
       "socials": {
-        "linkedin": "",
-        "website": ""
+        "linkedin": "https://www.linkedin.com/in/ikrishagarwal/",
+        "website": "https://www.ikrish.dev/"
       }
     }
   ],
@@ -253,6 +253,16 @@
         "linkedin": "",
         "website": ""
       }
+    },
+    {
+      "name": "Avinash Yadav",
+      "post": "Member",
+      "role": "Member",
+      "image": "/team/senior-coordinators/avinash-yadav.webp",
+      "socials": {
+        "linkedin": "https://www.linkedin.com/in/avinash-yadav-707415335",
+        "website": ""
+      }
     }
   ],
   "juniorCoordinators": [
@@ -281,6 +291,16 @@
       "post": "Junior Coordinator",
       "role": "Design",
       "image": "/team/junior-coordinators/anupriya-giri.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Mudavath Shivaram",
+      "post": "Junior Coordinator",
+      "role": "Event Management",
+      "image": "/team/junior-coordinators/mudavath-shivaram.webp",
       "socials": {
         "linkedin": "",
         "website": ""
@@ -361,16 +381,6 @@
       "post": "Junior Coordinator",
       "role": "Content",
       "image": "/team/junior-coordinators/pranay-anand.webp",
-      "socials": {
-        "linkedin": "",
-        "website": ""
-      }
-    },
-    {
-      "name": "Mudavath Shivaram",
-      "post": "Junior Coordinator",
-      "role": "Event Management",
-      "image": "/team/junior-coordinators/mudavath-shivaram.webp",
       "socials": {
         "linkedin": "",
         "website": ""
