@@ -6,7 +6,6 @@ import { Analytics } from "@vercel/analytics/react";
 // Components
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import Cursor from './components/Cursor';
 import AnimatedBackground from './components/AnimatedBackground';
 
 // Pages
@@ -70,7 +69,6 @@ const AppContents: React.FC = () => {
 
   return (
     <div className="bg-dark text-white min-h-screen selection:bg-primary selection:text-white">
-      <Cursor />
       <AnimatedBackground />
       {!hideNav && <Navbar />}
       <ScrollToTop />

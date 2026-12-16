@@ -1,7 +1,7 @@
 {
   "executiveBoard": [
     {
-      "name": "Rajeev Srivastava",
+      "name": "Rajeev Raj",
       "post": "Executive Board",
       "role": "President",
       "image": "/team/executive-board/rajeev-raj.webp",
@@ -73,22 +73,12 @@
   ],
   "coreTechnicalTeam": [
     {
-      "name": "Anushka Nandan",
-      "post": "Core Technical Team",
-      "role": "Publicity Head",
-      "image": "/team/core-technical-team/anushka-nandan.webp",
-      "socials": {
-        "linkedin": "",
-        "website": ""
-      }
-    },
-    {
       "name": "Ritu Raj",
       "post": "Core Technical Team",
       "role": "Publicity Head",
       "image": "/team/core-technical-team/ritu-raj.webp",
       "socials": {
-          "linkedin": "https://www.linkedin.com/in/ritu-raj-singh-b878a12bb",
+        "linkedin": "https://www.linkedin.com/in/ritu-raj-singh-b878a12bb",
         "website": ""
       }
     },
@@ -149,6 +139,16 @@
       "image": "/team/core-technical-team/aditi-maharor.webp",
       "socials": {
         "linkedin": "https://linkedin.com/in/aditimaharor",
+        "website": ""
+      }
+    },
+    {
+      "name": "Anushka Nandan",
+      "post": "Core Technical Team",
+      "role": "Event Head",
+      "image": "/team/core-technical-team/anushka-nandan.webp",
+      "socials": {
+        "linkedin": "",
         "website": ""
       }
     },
