@@ -32,10 +32,6 @@ const Contact: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start max-w-6xl mx-auto">
           {/* Info Side */}
           <SectionWrapper>
-            <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono-code text-primary mb-4">
-              <Terminal className="w-3.5 h-3.5" />
-              <span>DIRECT NODE COMMUNICATION</span>
-            </div>
             <h1 className="text-4xl sm:text-6xl md:text-7xl font-display font-extrabold text-white mb-6">
               Get in Touch.{' '}
               <span className="font-editorial text-primary font-normal block sm:inline">

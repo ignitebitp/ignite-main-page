@@ -90,22 +90,6 @@ const Home: React.FC = () => {
               </motion.div>
 
               {/* Live Metric Pills */}
-              <motion.div
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.8, delay: 0.4 }}
-                className="flex flex-wrap items-center gap-4 pt-4 border-t border-white/5 font-mono-code text-xs text-gray-400"
-              >
-                <div className="flex items-center space-x-2">
-                  <span className="w-2 h-2 rounded-full bg-cyber-green animate-pulse" />
-                  <span>ACTIVE RECRUITMENT: OPEN</span>
-                </div>
-                <span className="text-gray-700">|</span>
-                <div className="flex items-center space-x-2">
-                  <span className="text-primary">NODE:</span>
-                  <span className="text-gray-300">PATNA CAMPUS</span>
-                </div>
-              </motion.div>
             </div>
 
             {/* Right Column: Interactive Binary Rain Matrix Tree */}

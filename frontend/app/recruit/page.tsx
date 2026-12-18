@@ -196,10 +196,6 @@ const Recruit: React.FC = () => {
             <div className="container mx-auto px-6 max-w-2xl">
                 <SectionWrapper>
                     <div className="text-center mb-12">
-                        <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono-code text-primary mb-4">
-                            <Terminal className="w-3.5 h-3.5" />
-                            <span>COHORT RECRUITMENT {activeBatches.join(' / ') || 'ACTIVE'}</span>
-                        </div>
                         <h1 className="text-4xl sm:text-5xl font-display font-extrabold text-white mb-3">
                             Join IGNITE.{' '}
                             <span className="font-editorial text-primary font-normal block sm:inline">

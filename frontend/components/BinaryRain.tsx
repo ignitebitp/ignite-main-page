@@ -1,4 +1,7 @@
+'use client';
+
 import React, { useEffect, useRef } from 'react';
+import { useTheme } from '@/context/ThemeContext';
 
 interface BinaryRainProps {
   className?: string;
@@ -11,6 +14,10 @@ const BinaryRain: React.FC<BinaryRainProps> = ({
   speed = 1,
 }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const { theme } = useTheme();
+  const isLight = theme === 'light';
+  const themeRef = useRef(theme);
+  themeRef.current = theme;
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -33,6 +40,9 @@ const BinaryRain: React.FC<BinaryRainProps> = ({
       for (let i = 0; i < columns; i++) {
         drops[i] = Math.floor(Math.random() * -50);
       }
+      // Paint initial canvas background matching active theme
+      ctx.fillStyle = themeRef.current === 'light' ? '#f8f9fa' : '#0b0f14';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
     };
 
     init();
@@ -45,8 +55,10 @@ const BinaryRain: React.FC<BinaryRainProps> = ({
       if (time - lastTime < interval) return;
       lastTime = time;
 
+      const light = themeRef.current === 'light';
+
       // Subtle fade out for trailing rain effect
-      ctx.fillStyle = 'rgba(11, 15, 20, 0.15)';
+      ctx.fillStyle = light ? 'rgba(248, 249, 250, 0.2)' : 'rgba(11, 15, 20, 0.15)';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
 
       ctx.font = `${fontSize}px "JetBrains Mono", monospace`;
@@ -56,19 +68,35 @@ const BinaryRain: React.FC<BinaryRainProps> = ({
         const x = i * fontSize;
         const y = drops[i] * fontSize;
 
-        // Leading char is bright cyan / white, stream is rust neon orange / cyber green
-        if (Math.random() > 0.88) {
-          ctx.fillStyle = '#ffffff';
-          ctx.shadowColor = '#ffffff';
-          ctx.shadowBlur = 8;
-        } else if (i % 5 === 0) {
-          ctx.fillStyle = '#34d399'; // Terminal Green
-          ctx.shadowColor = '#34d399';
-          ctx.shadowBlur = 4;
+        if (light) {
+          // Light mode: crisp green matrix rain on light background
+          if (Math.random() > 0.88) {
+            ctx.fillStyle = '#064e3b';
+            ctx.shadowColor = 'rgba(5, 150, 105, 0.35)';
+            ctx.shadowBlur = 4;
+          } else if (i % 5 === 0) {
+            ctx.fillStyle = '#047857';
+            ctx.shadowColor = 'rgba(5, 150, 105, 0.2)';
+            ctx.shadowBlur = 2;
+          } else {
+            ctx.fillStyle = 'rgba(5, 150, 105, 0.82)';
+            ctx.shadowBlur = 0;
+          }
         } else {
-          ctx.fillStyle = 'rgba(255, 140, 90, 0.85)'; // Neon Rust Orange
-          ctx.shadowColor = '#ff8c5a';
-          ctx.shadowBlur = 4;
+          // Dark mode: leading char bright white, stream rust neon orange / cyber green
+          if (Math.random() > 0.88) {
+            ctx.fillStyle = '#ffffff';
+            ctx.shadowColor = '#ffffff';
+            ctx.shadowBlur = 8;
+          } else if (i % 5 === 0) {
+            ctx.fillStyle = '#34d399';
+            ctx.shadowColor = '#34d399';
+            ctx.shadowBlur = 4;
+          } else {
+            ctx.fillStyle = 'rgba(255, 140, 90, 0.85)';
+            ctx.shadowColor = '#ff8c5a';
+            ctx.shadowBlur = 4;
+          }
         }
 
         ctx.fillText(text, x, y);
@@ -92,39 +120,87 @@ const BinaryRain: React.FC<BinaryRainProps> = ({
       window.removeEventListener('resize', handleResize);
       cancelAnimationFrame(animationId);
     };
-  }, [speed]);
+  }, [speed, theme]);
 
   return (
-    <div className={`relative overflow-hidden rounded-2xl glass-card ${className}`}>
+    <div
+      className={`relative overflow-hidden rounded-2xl glass-card ${className}`}
+      style={{
+        background: isLight ? '#f8f9fa' : undefined,
+      }}
+    >
       {/* Top telemetry bar */}
-      <div className="flex items-center justify-between px-4 py-2.5 border-b border-white/10 bg-black/40 text-xs font-mono-code text-gray-400">
+      <div
+        className="flex items-center justify-between px-4 py-2.5 border-b text-xs font-mono-code"
+        style={{
+          borderColor: 'var(--border-divider)',
+          background: isLight ? 'rgba(255, 255, 255, 0.85)' : 'rgba(0, 0, 0, 0.4)',
+          color: 'var(--text-muted)',
+        }}
+      >
         <div className="flex items-center space-x-2">
-          <span className="w-2.5 h-2.5 rounded-full bg-cyber-green animate-pulse inline-block" />
-          <span className="text-cyber-green font-bold">STREAM: LIVE</span>
-          <span className="text-gray-600">|</span>
-          <span className="hidden sm:inline text-gray-400">NODE: BIT-MESRA</span>
+          <span
+            className="w-2.5 h-2.5 rounded-full animate-pulse inline-block"
+            style={{ backgroundColor: 'var(--color-green)' }}
+          />
+          <span className="font-bold" style={{ color: 'var(--color-green)' }}>
+            STREAM: LIVE
+          </span>
+          <span style={{ color: 'var(--border-strong)' }}>|</span>
+          <span className="hidden sm:inline" style={{ color: 'var(--text-muted)' }}>
+            NODE: BIT-MESRA
+          </span>
         </div>
-        <div className="text-[11px] text-gray-400">
-          <span className="text-primary font-bold">256-BIT</span> ENCRYPTED
+        <div className="text-[11px]" style={{ color: 'var(--text-muted)' }}>
+          <span className="font-bold" style={{ color: isLight ? 'var(--color-green)' : 'var(--accent)' }}>
+            256-BIT
+          </span>{' '}
+          ENCRYPTED
         </div>
       </div>
 
-      <div className="relative w-full h-[320px] md:h-[400px]">
+      <div
+        className="relative w-full h-[320px] md:h-[400px]"
+        style={{ backgroundColor: isLight ? '#f8f9fa' : '#0b0f14' }}
+      >
         <canvas ref={canvasRef} className="absolute inset-0 w-full h-full block" />
-        
+
         {/* Subtle grid and vignette overlay */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0b0f14] via-transparent to-transparent pointer-events-none opacity-80" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0b0f14]/60 via-transparent to-[#0b0f14]/60 pointer-events-none" />
+        <div
+          className={`absolute inset-0 bg-gradient-to-t via-transparent to-transparent pointer-events-none opacity-80 ${
+            isLight ? 'from-[#f8f9fa]' : 'from-[#0b0f14]'
+          }`}
+        />
+        <div
+          className={`absolute inset-0 bg-gradient-to-r via-transparent pointer-events-none ${
+            isLight ? 'from-[#f8f9fa]/60 to-[#f8f9fa]/60' : 'from-[#0b0f14]/60 to-[#0b0f14]/60'
+          }`}
+        />
 
         {/* Center overlay badge */}
-        <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between pointer-events-none bg-black/60 backdrop-blur-md px-4 py-2.5 rounded-xl border border-white/10">
+        <div
+          className="absolute bottom-5 left-5 right-5 flex items-center justify-between pointer-events-none backdrop-blur-md px-4 py-2.5 rounded-xl border"
+          style={{
+            background: isLight ? 'rgba(255, 255, 255, 0.85)' : 'rgba(0, 0, 0, 0.6)',
+            borderColor: 'var(--border-subtle)',
+          }}
+        >
           <div className="flex items-center space-x-3">
-            <div className="w-2 h-2 rounded-full bg-primary animate-ping" />
-            <div className="text-xs font-mono-code text-gray-300">
-              CORE SYSTEM: <span className="text-primary font-bold">ONLINE</span>
+            <div
+              className="w-2 h-2 rounded-full animate-ping"
+              style={{ backgroundColor: isLight ? 'var(--color-green)' : 'var(--accent)' }}
+            />
+            <div className="text-xs font-mono-code" style={{ color: 'var(--text-secondary)' }}>
+              CORE SYSTEM:{' '}
+              <span
+                className="font-bold"
+                style={{ color: isLight ? 'var(--color-green)' : 'var(--accent)' }}
+              >
+                ONLINE
+              </span>
             </div>
           </div>
-          <div className="text-[11px] font-mono-code text-gray-400">
+          <div className="text-[11px] font-mono-code" style={{ color: 'var(--text-muted)' }}>
             RATE: 104.8 KB/S
           </div>
         </div>

@@ -45,17 +45,6 @@ const Footer: React.FC = () => {
             </p>
 
             {/* Institutional Affiliation Badge & Real-time Status Pill */}
-            <div className="flex flex-wrap items-center gap-2 pt-2">
-              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono-code text-gray-300">
-                <Radio className="w-3 h-3 text-primary animate-pulse" />
-                <span>BIT Mesra Campus Node</span>
-              </div>
-
-              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-cyber-green/10 border border-cyber-green/30 text-xs font-mono-code text-cyber-green">
-                <span className="w-2 h-2 rounded-full bg-cyber-green animate-ping inline-block" />
-                <span>System Status: Operational</span>
-              </div>
-            </div>
           </div>
 
           {/* Quick Links Column */}
