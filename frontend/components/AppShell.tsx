@@ -5,6 +5,10 @@ import { usePathname } from 'next/navigation';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import AnimatedBackground from './AnimatedBackground';
+import GrainOverlay from './GrainOverlay';
+import MouseSpotlight from './MouseSpotlight';
+import CommandMenu from './CommandMenu';
+import { ThemeProvider } from '@/context/ThemeContext';
 import { Analytics } from '@vercel/analytics/react';
 
 // Scroll to top on route change
@@ -21,13 +25,29 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   const hideNav = pathname === '/exam';
 
   return (
-    <div className="bg-dark text-white min-h-screen selection:bg-primary selection:text-white relative">
-      <AnimatedBackground />
-      <ScrollToTop />
-      {!hideNav && <Navbar />}
-      <main className="relative z-10">{children}</main>
-      {!hideNav && <Footer />}
-      <Analytics />
-    </div>
+    <ThemeProvider>
+      <div
+        className="min-h-screen relative transition-colors duration-200"
+        style={{
+          backgroundColor: 'var(--bg-primary)',
+          color: 'var(--text-primary)',
+        }}
+      >
+        <a href="#main-content" className="hs-skip-link">
+          Skip to main content
+        </a>
+        <GrainOverlay />
+        <MouseSpotlight />
+        <AnimatedBackground />
+        <ScrollToTop />
+        <CommandMenu />
+        {!hideNav && <Navbar />}
+        <main id="main-content" className="relative z-10">
+          {children}
+        </main>
+        {!hideNav && <Footer />}
+        <Analytics />
+      </div>
+    </ThemeProvider>
   );
 }

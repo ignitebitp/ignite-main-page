@@ -5,13 +5,16 @@ import { motion } from 'framer-motion';
 import { ArrowUpRight, Code, Cpu, Users, Zap, Terminal, Shield, Sparkles, ChevronDown, Rocket, Layers, Target, Compass } from 'lucide-react';
 import SectionWrapper from '@/components/SectionWrapper';
 import BinaryRain from '@/components/BinaryRain';
+import BinaryRainTree from '@/components/BinaryRainTree';
 import InteractiveTerminal from '@/components/InteractiveTerminal';
+import { DURATION, EASE_OUT } from '@/lib/motion';
 import { Link } from '@/lib/navigation';
 import { ABOUT_US } from '@/data';
 
 const Home: React.FC = () => {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen relative">
+      <BinaryRainTree />
       {/* ================= HERO SECTION (2-COLUMN RESPONSIVE) ================= */}
       <section className="relative min-h-[92vh] pt-32 pb-20 flex items-center justify-center overflow-hidden">
         {/* Ambient radial glow */}
@@ -39,8 +42,8 @@ const Home: React.FC = () => {
               <motion.h1
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
-                className="text-[clamp(2.75rem,6vw,5.5rem)] font-display font-extrabold leading-[1.02] tracking-tight text-white"
+                transition={{ duration: DURATION.enter, delay: 0.08, ease: EASE_OUT }}
+                className="text-[clamp(2.8rem,5.5vw,4.6rem)] font-display font-extrabold leading-[1.08] tracking-[-0.03em] text-white"
               >
                 IGNITE THE <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-orange-400 to-amber-300">

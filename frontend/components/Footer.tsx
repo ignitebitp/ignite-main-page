@@ -5,7 +5,13 @@ import { ABOUT_US } from '../data';
 
 const Footer: React.FC = () => {
   return (
-    <footer className="relative bg-[#080c10] border-t border-white/10 pt-16 pb-10 overflow-hidden">
+    <footer
+      className="relative border-t pt-16 pb-10 overflow-hidden transition-colors duration-200"
+      style={{
+        backgroundColor: 'var(--bg-secondary)',
+        borderColor: 'var(--border-divider)',
+      }}
+    >
       {/* Specular top light line */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 max-w-4xl h-[1.5px] bg-gradient-to-r from-transparent via-white/40 to-transparent" />
       

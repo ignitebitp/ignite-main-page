@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { DURATION, EASE_OUT } from '@/lib/motion';
 
 interface Props {
   children: React.ReactNode;
@@ -7,14 +8,14 @@ interface Props {
   delay?: number;
 }
 
-const SectionWrapper: React.FC<Props> = ({ children, className = "", delay = 0 }) => {
+const SectionWrapper: React.FC<Props> = ({ children, className = '', delay = 0 }) => {
   return (
     <motion.section
-      initial={{ opacity: 0, y: 28 }}
+      initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.5, delay, ease: [0.16, 1, 0.3, 1] }}
-      className={`${className}`}
+      viewport={{ once: true, margin: '-80px' }}
+      transition={{ duration: DURATION.sectionEnter, delay, ease: EASE_OUT }}
+      className={className}
     >
       {children}
     </motion.section>
