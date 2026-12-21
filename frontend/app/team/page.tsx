@@ -14,8 +14,8 @@ const TeamCard: React.FC<{ member: TeamMember; isExecutive?: boolean }> = ({
   member,
   isExecutive = false,
 }) => {
-  const cardWidthClass = isExecutive ? 'w-[300px]' : 'w-[210px]';
-  const imgBoxClass = isExecutive ? 'w-[300px] h-[400px]' : 'w-[210px] h-[280px]';
+  const cardWidthClass = isExecutive ? 'w-[300px]' : 'w-[250px]';
+  const imgBoxClass = isExecutive ? 'w-[300px] h-[375px]' : 'w-[250px] aspect-[4/5]';
   const linkedinUrl = hasValidLink(member.socials?.linkedin) ? member.socials.linkedin!.trim() : '';
   const websiteUrl = hasValidLink(member.socials?.website) ? member.socials.website!.trim() : '';
   const hasAnyLink = Boolean(linkedinUrl || websiteUrl);
@@ -27,7 +27,7 @@ const TeamCard: React.FC<{ member: TeamMember; isExecutive?: boolean }> = ({
       className="relative group flex justify-center flex-shrink-0"
     >
       <div className={`glass-card box-content rounded-2xl overflow-hidden flex flex-col border-t-[1.5px] border-t-white/40 group-hover:border-primary/50 transition-all duration-300 ${cardWidthClass} flex-shrink-0 shadow-lg`}>
-        {/* Image placeholder: exactly 300x400 for Executive Board, 210x280 for others */}
+        {/* Image container: 4:5 aspect ratio (300x375 for Executive Board, 250px wide 4:5 for others) */}
         <div className={`relative ${imgBoxClass} overflow-hidden bg-[#0e1319] flex-shrink-0`}>
           <ProtectedImage
             src={member.image || '/placeholder.svg'}
@@ -160,7 +160,7 @@ const Team: React.FC = () => {
                 CORE TECHNICAL TEAM
               </h2>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-6 justify-items-center max-w-[964px] mx-auto">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-6 justify-items-center max-w-[1072px] mx-auto">
               {coreTeam.map((member, index) => (
                 <SectionWrapper key={`${member.name}-${member.role}-${index}`} delay={index * 0.03} className="flex justify-center flex-shrink-0">
                   <TeamCard member={member} />

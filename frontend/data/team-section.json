@@ -226,8 +226,8 @@
     },
     {
       "name": "Shivam Singh",
-      "post": "Member",
-      "role": "Member",
+      "post": "Senior Coordinator",
+      "role": "Content",
       "image": "/team/senior-coordinators/shivam-singh.webp",
       "socials": {
         "linkedin": "",
@@ -261,6 +261,46 @@
       "image": "/team/senior-coordinators/avinash-yadav.webp",
       "socials": {
         "linkedin": "https://www.linkedin.com/in/avinash-yadav-707415335",
+        "website": ""
+      }
+    },
+    {
+      "name": "Anshu Kumari",
+      "post": "Senior Coordinator",
+      "role": "Design",
+      "image": "/team/senior-coordinators/anshu-kumari.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Nishant Kumar",
+      "post": "Senior Coordinator",
+      "role": "Content",
+      "image": "/team/senior-coordinators/nishant-kumar.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Sanjivani Anshuman",
+      "post": "Senior Coordinator",
+      "role": "Design",
+      "image": "/team/senior-coordinators/sanjivani-anshuman.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Vertika",
+      "post": "Senior Coordinator",
+      "role": "Content",
+      "image": "/team/senior-coordinators/vertika.webp",
+      "socials": {
+        "linkedin": "",
         "website": ""
       }
     }
@@ -401,6 +441,46 @@
       "post": "Junior Coordinator",
       "role": "Design",
       "image": "/team/junior-coordinators/insha-karim.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Janmejay Shibaprasad Mahanta",
+      "post": "Junior Coordinator",
+      "role": "Design",
+      "image": "/team/junior-coordinators/janmejay-shibaprasad-mahanta.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Raj Laxmi",
+      "post": "Junior Coordinator",
+      "role": "Content",
+      "image": "/team/junior-coordinators/raj-laxmi.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Shreya Kumari",
+      "post": "Junior Coordinator",
+      "role": "Design",
+      "image": "/team/junior-coordinators/shreya-kumari.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Upendra Kumar",
+      "post": "Junior Coordinator",
+      "role": "Design",
+      "image": "/team/junior-coordinators/upendra-kumar.webp",
       "socials": {
         "linkedin": "",
         "website": ""
