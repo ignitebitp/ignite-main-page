@@ -186,7 +186,7 @@
   "members": [
     {
       "name": "Ashutosh Kumar",
-      "post": "Member",
+      "post": "Senior Coordinator",
       "role": "Member",
       "image": "/team/senior-coordinators/ashutosh-kumar.webp",
       "socials": {
@@ -196,7 +196,7 @@
     },
     {
       "name": "Raj Yash Gupta",
-      "post": "Member",
+      "post": "Senior Coordinator",
       "role": "Member",
       "image": "/team/senior-coordinators/raj-yash-gupta.webp",
       "socials": {
@@ -206,7 +206,7 @@
     },
     {
       "name": "Sahil Suman",
-      "post": "Member",
+      "post": "Senior Coordinator",
       "role": "Member",
       "image": "/team/senior-coordinators/sahil-suman.webp",
       "socials": {
@@ -216,7 +216,7 @@
     },
     {
       "name": "Soumya Sharma",
-      "post": "Member",
+      "post": "Senior Coordinator",
       "role": "Member",
       "image": "/team/senior-coordinators/soumya-sharma.webp",
       "socials": {
@@ -236,7 +236,7 @@
     },
     {
       "name": "Abhishek Bharti",
-      "post": "Member",
+      "post": "Senior Coordinator",
       "role": "Member",
       "image": "/team/senior-coordinators/abhishek-bharti.webp",
       "socials": {
@@ -256,7 +256,7 @@
     },
     {
       "name": "Avinash Yadav",
-      "post": "Member",
+      "post": "Senior Coordinator",
       "role": "Member",
       "image": "/team/senior-coordinators/avinash-yadav.webp",
       "socials": {
@@ -307,10 +307,10 @@
   ],
   "juniorCoordinators": [
     {
-      "name": "Raushan Raj",
+      "name": "Aayush Ranjan",
       "post": "Junior Coordinator",
       "role": "Content",
-      "image": "/team/junior-coordinators/raushan-raj.webp",
+      "image": "/team/junior-coordinators/aayush-ranjan.webp",
       "socials": {
         "linkedin": "",
         "website": ""
@@ -321,6 +321,16 @@
       "post": "Junior Coordinator",
       "role": "Social Media",
       "image": "/team/junior-coordinators/aditya-shrivastava.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Aman Kumar Kushwaha",
+      "post": "Junior Coordinator",
+      "role": "Design",
+      "image": "/team/junior-coordinators/aman-kumar-kushwaha.webp",
       "socials": {
         "linkedin": "",
         "website": ""
@@ -347,16 +357,6 @@
       }
     },
     {
-      "name": "Utkarsh Priyadarshi",
-      "post": "Junior Coordinator",
-      "role": "Design",
-      "image": "/team/junior-coordinators/utkarsh-priyadarshi.webp",
-      "socials": {
-        "linkedin": "",
-        "website": ""
-      }
-    },
-    {
       "name": "Arya Sumit",
       "post": "Junior Coordinator",
       "role": "Social Media",
@@ -367,70 +367,10 @@
       }
     },
     {
-      "name": "Kshitiz Tiwari",
-      "post": "Junior Coordinator",
-      "role": "Design",
-      "image": "/team/junior-coordinators/kshitiz-tiwari.webp",
-      "socials": {
-        "linkedin": "",
-        "website": ""
-      }
-    },
-    {
-      "name": "Aman Kumar Kushwaha",
-      "post": "Junior Coordinator",
-      "role": "Design",
-      "image": "/team/junior-coordinators/aman-kumar-kushwaha.webp",
-      "socials": {
-        "linkedin": "",
-        "website": ""
-      }
-    },
-    {
-      "name": "Kumari Pooja",
-      "post": "Junior Coordinator",
-      "role": "Design",
-      "image": "/team/junior-coordinators/kumari-pooja.webp",
-      "socials": {
-        "linkedin": "",
-        "website": ""
-      }
-    },
-    {
-      "name": "Puru Saraswat",
-      "post": "Junior Coordinator",
-      "role": "Event Management",
-      "image": "/team/junior-coordinators/puru-saraswat.webp",
-      "socials": {
-        "linkedin": "",
-        "website": ""
-      }
-    },
-    {
       "name": "Deep Anchal",
       "post": "Junior Coordinator",
       "role": "Design",
       "image": "/team/junior-coordinators/deep-anchal.webp",
-      "socials": {
-        "linkedin": "",
-        "website": ""
-      }
-    },
-    {
-      "name": "Pranay Anand",
-      "post": "Junior Coordinator",
-      "role": "Content",
-      "image": "/team/junior-coordinators/pranay-anand.webp",
-      "socials": {
-        "linkedin": "",
-        "website": ""
-      }
-    },
-    {
-      "name": "V. Parameswar Samy",
-      "post": "Junior Coordinator",
-      "role": "Content",
-      "image": "/team/junior-coordinators/v-parameswar-samy.webp",
       "socials": {
         "linkedin": "",
         "website": ""
@@ -457,10 +397,70 @@
       }
     },
     {
+      "name": "Kshitiz Tiwari",
+      "post": "Junior Coordinator",
+      "role": "Design",
+      "image": "/team/junior-coordinators/kshitiz-tiwari.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Kumari Pooja",
+      "post": "Junior Coordinator",
+      "role": "Design",
+      "image": "/team/junior-coordinators/kumari-pooja.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Pranay Anand",
+      "post": "Junior Coordinator",
+      "role": "Content",
+      "image": "/team/junior-coordinators/pranay-anand.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Pratiksha Singh",
+      "post": "Junior Coordinator",
+      "role": "PR",
+      "image": "/team/junior-coordinators/pratiksha-singh.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Puru Saraswat",
+      "post": "Junior Coordinator",
+      "role": "Event Management",
+      "image": "/team/junior-coordinators/puru-saraswat.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
       "name": "Raj Laxmi",
       "post": "Junior Coordinator",
       "role": "Content",
       "image": "/team/junior-coordinators/raj-laxmi.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "Raushan Raj",
+      "post": "Junior Coordinator",
+      "role": "Content",
+      "image": "/team/junior-coordinators/raushan-raj.webp",
       "socials": {
         "linkedin": "",
         "website": ""
@@ -487,10 +487,20 @@
       }
     },
     {
-      "name": "Aayush Ranjan",
+      "name": "Utkarsh Priyadarshi",
+      "post": "Junior Coordinator",
+      "role": "Design",
+      "image": "/team/junior-coordinators/utkarsh-priyadarshi.webp",
+      "socials": {
+        "linkedin": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "V. Parameswar Samy",
       "post": "Junior Coordinator",
       "role": "Content",
-      "image": "/team/junior-coordinators/aayush-ranjan.webp",
+      "image": "/team/junior-coordinators/v-parameswar-samy.webp",
       "socials": {
         "linkedin": "",
         "website": ""
