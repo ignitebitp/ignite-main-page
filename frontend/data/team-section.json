@@ -307,7 +307,7 @@
   ],
   "juniorCoordinators": [
     {
-      "name": "Aayush Ranjan",
+      "name": "Ayush Ranjan",
       "post": "Junior Coordinator",
       "role": "Content",
       "image": "/team/junior-coordinators/aayush-ranjan.webp",
@@ -321,16 +321,6 @@
       "post": "Junior Coordinator",
       "role": "Social Media",
       "image": "/team/junior-coordinators/aditya-shrivastava.webp",
-      "socials": {
-        "linkedin": "",
-        "website": ""
-      }
-    },
-    {
-      "name": "Aman Kumar Kushwaha",
-      "post": "Junior Coordinator",
-      "role": "Design",
-      "image": "/team/junior-coordinators/aman-kumar-kushwaha.webp",
       "socials": {
         "linkedin": "",
         "website": ""
@@ -432,7 +422,7 @@
       "role": "PR",
       "image": "/team/junior-coordinators/pratiksha-singh.webp",
       "socials": {
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/pratiksha-singh01/",
         "website": ""
       }
     },
