@@ -10,9 +10,10 @@ import { TEAM_SECTION } from '@/data';
 
 const hasValidLink = (url?: string) => Boolean(url && url.trim() !== '' && url.trim() !== '#');
 
-const TeamCard: React.FC<{ member: TeamMember; isExecutive?: boolean }> = ({
+const TeamCard: React.FC<{ member: TeamMember; isExecutive?: boolean; priority?: boolean }> = ({
   member,
   isExecutive = false,
+  priority = false,
 }) => {
   const cardWidthClass = isExecutive ? 'w-[300px]' : 'w-[250px]';
   const imgBoxClass = isExecutive ? 'w-[300px] h-[375px]' : 'w-[250px] aspect-[4/5]';
@@ -32,6 +33,7 @@ const TeamCard: React.FC<{ member: TeamMember; isExecutive?: boolean }> = ({
           <ProtectedImage
             src={member.image || '/placeholder.svg'}
             alt={member.name}
+            priority={priority}
             className="transition-transform duration-700 group-hover:scale-105"
           />
 
@@ -40,7 +42,7 @@ const TeamCard: React.FC<{ member: TeamMember; isExecutive?: boolean }> = ({
 
           {/* Socials floating trigger on image bottom-left */}
           {hasAnyLink && (
-            <div className={`absolute ${isExecutive ? 'bottom-3 left-3' : 'bottom-2.5 left-2.5'} flex items-center gap-1.5 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-200 z-20`}>
+            <div className={`force-dark absolute ${isExecutive ? 'bottom-3 left-3' : 'bottom-2.5 left-2.5'} flex items-center gap-1.5 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-200 z-20`}>
               {linkedinUrl && (
                 <a
                   href={linkedinUrl}
@@ -135,8 +137,8 @@ const Team: React.FC = () => {
           {/* Top Row: Only President centered */}
           {president && (
             <div className="flex justify-center max-w-[964px] mx-auto mb-10">
-              <SectionWrapper delay={0.06} className="flex justify-center">
-                <TeamCard member={president} isExecutive />
+              <SectionWrapper delay={0.05} className="flex justify-center">
+                <TeamCard member={president} isExecutive priority />
               </SectionWrapper>
             </div>
           )}
@@ -144,8 +146,8 @@ const Team: React.FC = () => {
           {/* Remaining Executive Board in 3 Columns */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center max-w-[964px] mx-auto">
             {otherExecutives.map((exec, index) => (
-              <SectionWrapper key={`${exec.name}-${exec.role}-${index}`} delay={0.1 + index * 0.03} className="flex justify-center">
-                <TeamCard member={exec} isExecutive />
+              <SectionWrapper key={`${exec.name}-${exec.role}-${index}`} delay={(index % 3) * 0.06} className="flex justify-center">
+                <TeamCard member={exec} isExecutive priority />
               </SectionWrapper>
             ))}
           </div>
@@ -162,7 +164,7 @@ const Team: React.FC = () => {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-6 justify-items-center max-w-[1072px] mx-auto">
               {coreTeam.map((member, index) => (
-                <SectionWrapper key={`${member.name}-${member.role}-${index}`} delay={index * 0.03} className="flex justify-center flex-shrink-0">
+                <SectionWrapper key={`${member.name}-${member.role}-${index}`} delay={(index % 4) * 0.06} className="flex justify-center flex-shrink-0">
                   <TeamCard member={member} />
                 </SectionWrapper>
               ))}
@@ -181,7 +183,7 @@ const Team: React.FC = () => {
             </div>
             <div className="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto">
               {members.map((member, index) => (
-                <SectionWrapper key={`${member.name}-${member.role}-${index}`} delay={index * 0.02} className="flex justify-center flex-shrink-0">
+                <SectionWrapper key={`${member.name}-${member.role}-${index}`} delay={(index % 4) * 0.06} className="flex justify-center flex-shrink-0">
                   <TeamCard member={member} />
                 </SectionWrapper>
               ))}
@@ -200,7 +202,7 @@ const Team: React.FC = () => {
             </div>
             <div className="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto">
               {juniorCoordinators.map((member, index) => (
-                <SectionWrapper key={`${member.name}-${member.role}-${index}`} delay={index * 0.02} className="flex justify-center flex-shrink-0">
+                <SectionWrapper key={`${member.name}-${member.role}-${index}`} delay={(index % 4) * 0.06} className="flex justify-center flex-shrink-0">
                   <TeamCard member={member} />
                 </SectionWrapper>
               ))}

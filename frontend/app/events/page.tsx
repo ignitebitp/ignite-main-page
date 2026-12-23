@@ -73,7 +73,7 @@ const Events: React.FC = () => {
     >
       {/* Image for Root Events */}
       {!isSub && (
-        <div className="h-52 md:h-64 overflow-hidden relative bg-[#0e1319]">
+        <div className="force-dark h-52 md:h-64 overflow-hidden relative bg-[#0e1319]">
           {event.image ? (
             <img
               src={event.image}
@@ -250,7 +250,7 @@ const Events: React.FC = () => {
               initial={{ scale: 0.95, opacity: 0, y: 8 }}
               animate={{ scale: 1, opacity: 1, y: 0, transition: { duration: 0.22, ease: [0.16, 1, 0.3, 1] } }}
               exit={{ scale: 0.95, opacity: 0, y: 6, transition: { duration: 0.16, ease: 'easeIn' } }}
-              className="glass-card bg-[#0e1319]/95 border-t-[1.5px] border-t-white/50 rounded-2xl p-6 md:p-8 max-w-md w-full relative shadow-2xl"
+              className="glass-card bg-[var(--bg-card-solid)] border-t-[1.5px] border-t-white/50 rounded-2xl p-6 md:p-8 max-w-md w-full relative shadow-2xl"
             >
               <button
                 onClick={() => setSelectedEvent(null)}

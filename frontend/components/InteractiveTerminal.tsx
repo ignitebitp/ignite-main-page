@@ -155,7 +155,7 @@ Permission: Standard Interactive Shell. Run "decrypt" to escalate privileges.`,
   };
 
   return (
-    <div className="w-full rounded-2xl glass-card overflow-hidden shadow-2xl border-t-[1.5px] border-t-white/40">
+    <div className="force-dark w-full rounded-2xl glass-card overflow-hidden shadow-2xl border-t-[1.5px] border-t-white/40">
       {/* Terminal Title Bar */}
       <div className="flex items-center justify-between px-4 py-3 bg-[#0e1319] border-b border-white/10 select-none">
         <div className="flex items-center space-x-2">

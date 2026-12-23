@@ -20,7 +20,7 @@ const WhatsAppModal: React.FC<{ link: string; onClose: () => void }> = ({ link, 
                 animate={{ scale: 1, opacity: 1, y: 0 }}
                 exit={{ scale: 0.9, opacity: 0 }}
                 transition={{ type: 'spring', stiffness: 350, damping: 28 }}
-                className="relative glass-card bg-[#0e1319]/95 border-t-[1.5px] border-t-white/50 rounded-2xl p-8 max-w-md w-full shadow-2xl text-center"
+                className="relative glass-card bg-[var(--bg-card-solid)] border-t-[1.5px] border-t-white/50 rounded-2xl p-8 max-w-md w-full shadow-2xl text-center"
             >
                 <button
                     onClick={onClose}
@@ -276,7 +276,7 @@ const Recruit: React.FC = () => {
                                         value={form.semester}
                                         onChange={handleChange}
                                         required
-                                        className={`${inputClass} bg-[#0c1015] cursor-pointer`}
+                                        className={`${inputClass} bg-[var(--bg-card-solid)] cursor-pointer`}
                                     >
                                         <option value="1st Semester">1st Semester</option>
                                         <option value="2nd Semester">2nd Semester</option>

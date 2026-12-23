@@ -158,7 +158,7 @@ const Gallery: React.FC = () => {
                   </div>
                 )}
 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0b0f14] via-[#0b0f14]/40 to-transparent p-5 flex flex-col justify-end text-left">
+                <div className="force-dark absolute inset-0 bg-gradient-to-t from-[#0b0f14] via-[#0b0f14]/40 to-transparent p-5 flex flex-col justify-end text-left">
                   <p className="text-[10px] text-primary font-mono-code font-bold mb-1 uppercase tracking-widest">
                     {item.category}
                   </p>
@@ -176,7 +176,7 @@ const Gallery: React.FC = () => {
                 </div>
 
                 {item.link && (
-                  <div className="absolute top-3 left-3 bg-black/70 backdrop-blur-md border border-white/10 rounded-full px-2.5 py-1 flex items-center gap-1.5">
+                  <div className="force-dark absolute top-3 left-3 bg-black/70 backdrop-blur-md border border-white/10 rounded-full px-2.5 py-1 flex items-center gap-1.5">
                     <ExternalLink className="w-3 h-3 text-cyber-green" />
                     <span className="text-[10px] text-cyber-green font-mono-code">GOOGLE PHOTOS</span>
                   </div>
@@ -200,7 +200,7 @@ const Gallery: React.FC = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[60] bg-black/95 backdrop-blur-xl p-4 md:p-8 overflow-y-auto"
+            className="force-dark fixed inset-0 z-[60] bg-black/95 backdrop-blur-xl p-4 md:p-8 overflow-y-auto"
             onClick={() => setSelectedImage(null)}
           >
             <div className="max-w-7xl mx-auto w-full min-h-full flex flex-col">

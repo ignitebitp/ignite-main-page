@@ -97,7 +97,7 @@ const Alumni: React.FC = () => {
                   id="batch-admission-select"
                   value={selectedBatch}
                   onChange={e => setSelectedBatch(e.target.value)}
-                  className="w-full pl-11 pr-4 py-3 rounded-xl bg-[#0e1319] border border-white/10 text-white focus:outline-none focus:border-primary text-sm font-mono-code transition-colors cursor-pointer"
+                  className="w-full pl-11 pr-4 py-3 rounded-xl bg-[var(--bg-card-solid)] border border-white/10 text-white focus:outline-none focus:border-primary text-sm font-mono-code transition-colors cursor-pointer"
                 >
                   {batches.map(batch => (
                     <option key={batch} value={batch}>
@@ -213,7 +213,7 @@ const Alumni: React.FC = () => {
                                 href={linkedinUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="w-6 h-6 rounded-full bg-black/80 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:text-primary hover:border-primary/50 transition-colors shadow-md"
+                                className="force-dark w-6 h-6 rounded-full bg-black/80 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:text-primary hover:border-primary/50 transition-colors shadow-md"
                                 aria-label={`${alum.name} LinkedIn`}
                               >
                                 <Linkedin size={11} />
@@ -224,7 +224,7 @@ const Alumni: React.FC = () => {
                                 href={websiteUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="w-6 h-6 rounded-full bg-black/80 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:text-primary hover:border-primary/50 transition-colors shadow-md"
+                                className="force-dark w-6 h-6 rounded-full bg-black/80 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:text-primary hover:border-primary/50 transition-colors shadow-md"
                                 aria-label={`${alum.name} Website`}
                               >
                                 <Globe size={11} />

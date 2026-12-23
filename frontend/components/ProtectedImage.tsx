@@ -6,18 +6,59 @@ interface ProtectedImageProps {
   src: string;
   alt: string;
   className?: string;
+  priority?: boolean;
 }
 
-const ProtectedImage: React.FC<ProtectedImageProps> = ({ src, alt, className = '' }) => {
+const ProtectedImage: React.FC<ProtectedImageProps> = ({
+  src,
+  alt,
+  className = '',
+  priority = false,
+}) => {
+  const containerRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [loaded, setLoaded] = useState(false);
+  const [shouldLoad, setShouldLoad] = useState(priority);
 
   useEffect(() => {
+    if (priority || shouldLoad) return;
+    const el = containerRef.current;
+    if (!el || typeof IntersectionObserver === 'undefined') {
+      setShouldLoad(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setShouldLoad(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '400px 0px' }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [priority, shouldLoad]);
+
+  useEffect(() => {
+    if (!shouldLoad) return;
     let active = true;
 
     const drawToCanvas = (url: string) => {
       const img = new Image();
-      img.onload = () => {
+      img.decoding = 'async';
+      img.onload = async () => {
+        if (!active) return;
+
+        if (typeof img.decode === 'function') {
+          try {
+            await img.decode();
+          } catch {
+            // Fallback to direct drawImage if decode rejects
+          }
+        }
         if (!active) return;
 
         const canvas = canvasRef.current;
@@ -68,7 +109,7 @@ const ProtectedImage: React.FC<ProtectedImageProps> = ({ src, alt, className = '
     return () => {
       active = false;
     };
-  }, [src]);
+  }, [src, shouldLoad]);
 
   const blockEvent = (e: React.SyntheticEvent) => {
     e.preventDefault();
@@ -77,6 +118,7 @@ const ProtectedImage: React.FC<ProtectedImageProps> = ({ src, alt, className = '
 
   return (
     <div
+      ref={containerRef}
       role="img"
       aria-label={alt}
       onContextMenu={blockEvent}
@@ -92,7 +134,7 @@ const ProtectedImage: React.FC<ProtectedImageProps> = ({ src, alt, className = '
         ref={canvasRef}
         onContextMenu={blockEvent}
         onDragStart={blockEvent}
-        className={`w-full h-full block transition-opacity duration-300 ${
+        className={`w-full h-full block transition-opacity duration-300 ease-out ${
           loaded ? 'opacity-100' : 'opacity-0'
         }`}
       />

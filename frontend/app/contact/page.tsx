@@ -61,8 +61,20 @@ const Contact: React.FC = () => {
                 </div>
                 <div>
                   <h3 className="text-sm font-mono-code uppercase tracking-wider text-gray-300">Voice Line</h3>
-                  <p className="text-base font-semibold text-white font-mono-code">+91 9608006152</p>
-                  <p className="text-base font-semibold text-white font-mono-code">+91 7909040346</p>
+                  <div className="flex flex-col">
+                    <a
+                      href="tel:+919608006152"
+                      className="text-base font-semibold text-white font-mono-code hover:text-primary transition-colors"
+                    >
+                      +91 9608006152
+                    </a>
+                    <a
+                      href="tel:+918092257472"
+                      className="text-base font-semibold text-white font-mono-code hover:text-primary transition-colors"
+                    >
+                      +91 8092257472
+                    </a>
+                  </div>
                 </div>
               </div>
 

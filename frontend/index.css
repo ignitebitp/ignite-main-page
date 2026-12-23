@@ -96,38 +96,45 @@
   --bg-primary: #f8f9fa;
   --bg-secondary: #f1f3f5;
   --bg-card-solid: #ffffff;
-  --bg-glass: rgba(248, 249, 250, 0.88);
-  --nav-bg: rgba(248, 249, 250, 0.88);
-  --input-bg: rgba(255, 255, 255, 0.65);
-  --tag-bg: rgba(0, 0, 0, 0.05);
+  --bg-glass: rgba(255, 255, 255, 0.86);
+  --nav-bg: rgba(248, 249, 250, 0.90);
+  --input-bg: rgba(255, 255, 255, 0.90);
+  --tag-bg: rgba(15, 20, 25, 0.06);
 
   --text-primary: #0f1419;
   --text-secondary: #4b5563;
-  --text-muted: #6b7280;
+  --text-muted: #525a65;
 
-  --border-subtle: rgba(15, 20, 25, 0.10);
-  --border-strong: rgba(15, 20, 25, 0.18);
+  --border-subtle: rgba(15, 20, 25, 0.12);
+  --border-strong: rgba(15, 20, 25, 0.24);
   --border-specular: rgba(255, 255, 255, 1);
-  --border-divider: rgba(0, 0, 0, 0.06);
+  --border-divider: rgba(15, 20, 25, 0.10);
 
-  --accent: #d8683e;
-  --accent-hover: #e3744a;
-  --accent-dim: rgba(216, 104, 62, 0.10);
-  --accent-glow: rgba(216, 104, 62, 0.22);
+  --color-primary: #c2410c;
+  --color-primary-hover: #9a3412;
+  --color-primary-dark: #9a3412;
+  --color-primary-light: #ea580c;
+  --color-primary-dim: rgba(194, 65, 12, 0.10);
+  --color-primary-glow: rgba(194, 65, 12, 0.22);
 
-  --color-green: #059669;
-  --color-red: #d33434;
-  --color-blue: #2563eb;
-  --color-orange: #ea580c;
-  --color-purple: #7c3aed;
-  --color-amber: #d97706;
+  --accent: #c2410c;
+  --accent-hover: #9a3412;
+  --accent-dim: rgba(194, 65, 12, 0.10);
+  --accent-glow: rgba(194, 65, 12, 0.22);
+
+  --color-green: #047857;
+  --color-red: #b91c1c;
+  --color-blue: #1d4ed8;
+  --color-orange: #c2410c;
+  --color-purple: #6d28d9;
+  --color-amber: #b45309;
 
   --canvas-bg: var(--bg-primary);
   --secondary-bg: var(--bg-secondary);
   --surface-card: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, var(--bg-glass) 100%);
   --card-border-top: var(--border-specular);
-  --card-border-side: rgba(15, 20, 25, 0.09);
-  --card-border-bottom: rgba(15, 20, 25, 0.12);
+  --card-border-side: rgba(15, 20, 25, 0.11);
+  --card-border-bottom: rgba(15, 20, 25, 0.14);
   --text-main: var(--text-primary);
   --primary-accent: var(--accent);
   --primary-glow: var(--accent-glow);
@@ -561,38 +568,90 @@ button:active:not(:disabled),
   background-color: var(--bg-primary);
 }
 
-[data-theme="light"] .text-white:not(.btn-cyber-violet):not(.btn-cyber-violet *) {
+[data-theme="light"] .text-white:not(.btn-cyber-primary):not(.btn-cyber-primary *):not(.btn-cyber-violet):not(.btn-cyber-violet *):not(.bg-primary):not(.bg-primary *):not(.bg-purple-600):not(.bg-purple-600 *):not(.bg-green-700):not(.bg-green-700 *):not(.bg-red-600):not(.bg-red-600 *):not(.force-dark):not(.force-dark *) {
   color: var(--text-primary);
 }
 
-[data-theme="light"] .text-gray-300 {
+[data-theme="light"] .bg-primary.text-black {
+  color: #ffffff;
+}
+
+[data-theme="light"] .text-gray-100:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-gray-200:not(.force-dark):not(.force-dark *) {
+  color: #1f2937;
+}
+
+[data-theme="light"] .text-gray-300:not(.force-dark):not(.force-dark *) {
   color: #374151;
 }
 
-[data-theme="light"] .text-gray-400 {
+[data-theme="light"] .text-gray-400:not(.force-dark):not(.force-dark *) {
   color: var(--text-secondary);
 }
 
-[data-theme="light"] .text-gray-500 {
+[data-theme="light"] .text-gray-500:not(.force-dark):not(.force-dark *) {
   color: var(--text-muted);
 }
 
-[data-theme="light"] .bg-black\/30,
-[data-theme="light"] .bg-black\/40 {
-  background-color: rgba(255, 255, 255, 0.55);
+[data-theme="light"] .text-green-400:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-emerald-400:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-cyber-green:not(.force-dark):not(.force-dark *) {
+  color: var(--color-green);
 }
 
-[data-theme="light"] .border-white\/10,
-[data-theme="light"] .border-white\/5 {
-  border-color: var(--border-divider);
+[data-theme="light"] .text-red-400:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-red-500:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-cyber-red:not(.force-dark):not(.force-dark *) {
+  color: var(--color-red);
 }
 
-[data-theme="light"] .bg-white\/5 {
+[data-theme="light"] .text-blue-400:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-blue-300:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-cyber-blue:not(.force-dark):not(.force-dark *) {
+  color: var(--color-blue);
+}
+
+[data-theme="light"] .text-purple-400:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-purple-300:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-cyber-violet:not(.force-dark):not(.force-dark *) {
+  color: var(--color-purple);
+}
+
+[data-theme="light"] .text-yellow-400:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-yellow-300:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-amber-300:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-amber-400:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .text-cyber-amber:not(.force-dark):not(.force-dark *) {
+  color: var(--color-amber);
+}
+
+[data-theme="light"] .text-orange-400:not(.force-dark):not(.force-dark *) {
+  color: var(--color-orange);
+}
+
+[data-theme="light"] .bg-black\/30:not(.force-dark),
+[data-theme="light"] .bg-black\/40:not(.force-dark) {
+  background-color: rgba(15, 20, 25, 0.03);
+}
+
+[data-theme="light"] .border-white\/5:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .border-white\/10:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .border-white\/15:not(.force-dark):not(.force-dark *),
+[data-theme="light"] .border-white\/20:not(.force-dark):not(.force-dark *) {
+  border-color: var(--border-subtle);
+}
+
+[data-theme="light"] .bg-white\/5:not(.force-dark):not(.force-dark *) {
   background-color: rgba(15, 20, 25, 0.04);
 }
 
-[data-theme="light"] .bg-white\/10 {
+[data-theme="light"] .bg-white\/10:not(.force-dark):not(.force-dark *) {
   background-color: rgba(15, 20, 25, 0.07);
+}
+
+[data-theme="light"] select option {
+  background-color: var(--bg-card-solid);
+  color: var(--text-primary);
 }
 
 /* ================= MOBILE GPU & BATTERY GUARDRAILS (<= 768px) ================= */

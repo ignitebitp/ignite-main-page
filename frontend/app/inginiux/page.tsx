@@ -173,7 +173,7 @@ const Inginiux: React.FC = () => {
                                 <input name="email" value={form.email} onChange={handleChange} placeholder="Email Address *" type="email" required className={inputClass} />
                                 <input name="phone" value={form.phone} onChange={handleChange} placeholder="Phone Number *" required className={inputClass} />
                                 <input name="rollNo" value={form.rollNo} onChange={handleChange} placeholder="Roll Number *" required className={inputClass} />
-                                <select name="branch" value={form.branch} onChange={handleChange} className={`${inputClass} cursor-pointer bg-[#0e1319]`}>
+                                <select name="branch" value={form.branch} onChange={handleChange} className={`${inputClass} cursor-pointer bg-[var(--bg-card-solid)]`}>
                                     <option value="">Select Branch</option>
                                     <option>Computer Science</option>
                                     <option>Information Technology</option>
